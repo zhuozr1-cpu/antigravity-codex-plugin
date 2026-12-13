@@ -1,0 +1,12 @@
+{
+  "name": "codex",
+  "displayName": "Codex Orchestrator",
+  "version": "1.0.0",
+  "description": "Direct local OpenAI Codex CLI across Git, SVN, and plain workspaces with mandatory self-check, independent diff/test review, dynamic model/reasoning management, and an interactive Codex Console UI.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "/codex 查看可用模型并打开 Codex 控制台",
+    "/codex 修复当前项目的 bug 并独立验收",
+    "/codex 审查当前未提交的改动"
+  ]
+}
